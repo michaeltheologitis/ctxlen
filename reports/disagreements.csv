@@ -60,6 +60,8 @@ databricks/system.ai.gemini-4-carbon,max_output,1048576,65536,databricks/system.
 deepinfra/ByteDance/Seed-2.0-code,max_output,256000,131072,deepinfra/ByteDance/Seed-2.0-code
 deepinfra/ByteDance/Seed-2.0-pro,max_input,256000,224000,deepinfra/ByteDance/Seed-2.0-pro
 deepinfra/ByteDance/Seed-2.0-pro,max_output,256000,128000,deepinfra/ByteDance/Seed-2.0-pro
+deepinfra/Qwen/Qwen2.5-72B-Instruct,max_output,32768,8192,deepinfra/Qwen/Qwen2.5-72B-Instruct
+deepinfra/Qwen/Qwen3-14B,max_output,40960,32768,deepinfra/Qwen/Qwen3-14B
 deepinfra/Qwen/Qwen3-235B-A22B-Instruct-2507,max_output,262144,16384,deepinfra/Qwen/Qwen3-235B-A22B-Instruct-2507
 deepinfra/Qwen/Qwen3-30B-A3B,max_output,40960,16384,deepinfra/Qwen/Qwen3-30B-A3B
 deepinfra/Qwen/Qwen3-32B,max_output,40960,16384,deepinfra/Qwen/Qwen3-32B
