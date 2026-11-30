@@ -7194,7 +7194,8 @@
 "fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast":["fireworks_ai",1048576,131072,1048576],
 "databricks/databricks-gemini-nano-banana-2-1":["databricks",131072,32768,null],
 "databricks/system.ai.gemini-4-neon":["databricks",1048576,1048576,null],
-"databricks/databricks-kimi-k3-1-pro-fast":["databricks",1048576,1048576,null]},
+"databricks/databricks-kimi-k3-1-pro-fast":["databricks",1048576,1048576,null],
+"fireworks_ai/accounts/fireworks/models/inkling-2-mini":["fireworks_ai",1048576,65536,1048576]},
 "fills":{
 "ai21/jamba-large":["ai21",256000,4096,256000],
 "ai21/jamba-mini":["ai21",256000,4096,256000],
@@ -7562,7 +7563,6 @@
 "empiriolabs/glm-4-6v-flash":["empiriolabs",131072,32768,131072],
 "empiriolabs/glm-4-7-flash":["empiriolabs",202752,131072,202752],
 "empiriolabs/qwen4-max":["empiriolabs",983616,262144,983616],
-"fireworks_ai/accounts/fireworks/models/inkling-2-mini":["fireworks_ai",1048576,65536,1048576],
 "fireworks_ai/accounts/fireworks/models/qwen3p8-2p4t-a95b":["fireworks_ai",262144,131072,262144],
 "gmi/anthropic/claude-opus-4.6":["gmi",409600,128000,409600],
 "gmi/anthropic/claude-opus-4.7":["gmi",409600,128000,409600],
