@@ -7923,7 +7923,6 @@
 "nano-gpt/fireworks/ember-1":["nano-gpt",1048576,131072,1048576],
 "nano-gpt/gemini-2.5-flash":["nano-gpt",1048576,65536,1048576],
 "nano-gpt/gemini-2.5-flash-lite":["nano-gpt",1048576,65536,1048576],
-"nano-gpt/gemini-2.5-flash-nothinking":["nano-gpt",1048576,65536,1048576],
 "nano-gpt/gemini-2.5-pro":["nano-gpt",1048576,65536,1048576],
 "nano-gpt/gemini-2.5-pro-preview-06-05":["nano-gpt",1048576,65536,1048576],
 "nano-gpt/gemini-3-pro-image-preview":["nano-gpt",65536,32768,65536],
