@@ -148,6 +148,7 @@ gemini/gemini-4-hydrogen,max_output,1048576,65536,google/gemini-4-hydrogen
 gemini/gemini-4-neon,max_output,1048576,65536,google/gemini-4-neon
 gemini/lyria-3-clip-preview,max_output,8192,65536,google/lyria-3-clip-preview
 gemini/lyria-3-pro-preview,max_output,8192,65536,google/lyria-3-pro-preview
+global.amazon.ergo-1.0,max_input,868928,1048576,amazon-bedrock/global.amazon.ergo-1.0
 global.anthropic.claude-sonnet-4-6,max_output,64000,128000,amazon-bedrock/global.anthropic.claude-sonnet-4-6
 global.moonshotai.kimi-k3.1,max_input,868928,1048576,amazon-bedrock/global.moonshotai.kimi-k3.1
 global.openai.gpt-6.1-sol,max_input,1000000,922000,amazon-bedrock/global.openai.gpt-6.1-sol
@@ -203,7 +204,11 @@ nebius/zai-org/GLM-5.3,context,1048576,1024000,nebius/zai-org/GLM-5.3
 nebius/zai-org/GLM-5.3-Flash,context,1048576,1024000,nebius/zai-org/GLM-5.3-Flash
 novita/baai/bge-m3,context,96000,8192,novita-ai/baai/bge-m3
 novita/tencent/hy3,max_input,262144,192000,novita-ai/tencent/hy3
+novita/zai-org/glm-4.6,context,204800,202752,novita-ai/zai-org/glm-4.6
+novita/zai-org/glm-4.7,context,204800,202752,novita-ai/zai-org/glm-4.7
 nvidia.nemotron-super-3-120b,max_output,32000,131072,amazon-bedrock/nvidia.nemotron-super-3-120b
+nvidia_nim/minimaxai/minimax-m3.1-flash,context,1048576,262144,nvidia/minimaxai/minimax-m3.1-flash
+nvidia_nim/minimaxai/minimax-m3.1-flash,max_input,1048576,262144,nvidia/minimaxai/minimax-m3.1-flash
 nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b,max_output,32768,65536,nvidia/nvidia/nemotron-3-ultra-550b-a55b
 nvidia_nim/nvidia/nemotron-3.5-super-vl-120b-a12b,max_output,131072,8192,nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b
 oci/meta.llama-4-maverick-17b-128e-instruct-fp8,context,1048576,512000,oci/meta.llama-4-maverick-17b-128e-instruct-fp8
@@ -266,6 +271,7 @@ together_ai/thinkingmachines/Inkling-2-Small,max_output,1048576,262144,togethera
 together_ai/zai-org/GLM-5.2,max_output,128000,164000,togetherai/zai-org/GLM-5.2
 together_ai/zai-org/GLM-5.3,max_output,128000,262144,togetherai/zai-org/GLM-5.3
 together_ai/zai-org/GLM-5.3-Flash,max_output,128000,400000,togetherai/zai-org/GLM-5.3-Flash
+us.amazon.ergo-1.0,max_input,868928,1048576,amazon-bedrock/us.amazon.ergo-1.0
 us.anthropic.claude-sonnet-4-6,max_output,64000,128000,amazon-bedrock/us.anthropic.claude-sonnet-4-6
 us.mistral.pixtral-large-2502-v1:0,max_output,16384,8192,amazon-bedrock/us.mistral.pixtral-large-2502-v1:0
 us.moonshotai.kimi-k3.1,max_input,868928,1048576,amazon-bedrock/us.moonshotai.kimi-k3.1
