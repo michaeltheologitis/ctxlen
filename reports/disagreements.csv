@@ -57,6 +57,7 @@ databricks/databricks-llama-4-maverick,max_output,128000,8192,databricks/databri
 databricks/databricks-meta-llama-3-1-8b-instruct,max_output,128000,8192,databricks/databricks-meta-llama-3-1-8b-instruct
 databricks/databricks-meta-llama-3-3-70b-instruct,max_output,128000,8192,databricks/databricks-meta-llama-3-3-70b-instruct
 databricks/system.ai.gemini-4-carbon,max_output,1048576,65536,databricks/system.ai.gemini-4-carbon
+databricks/system.ai.gemini-4-neon,max_output,1048576,65536,databricks/system.ai.gemini-4-neon
 deepinfra/ByteDance/Seed-2.0-code,max_output,256000,131072,deepinfra/ByteDance/Seed-2.0-code
 deepinfra/ByteDance/Seed-2.0-pro,max_input,256000,224000,deepinfra/ByteDance/Seed-2.0-pro
 deepinfra/ByteDance/Seed-2.0-pro,max_output,256000,128000,deepinfra/ByteDance/Seed-2.0-pro
@@ -189,10 +190,6 @@ morph/morph-v3-large,max_output,16000,131072,morph/morph-v3-large
 nebius/NousResearch/Hermes-4-405B,max_input,131072,120000,nebius/NousResearch/Hermes-4-405B
 nebius/NousResearch/Hermes-4-405B,max_output,131072,8192,nebius/NousResearch/Hermes-4-405B
 nebius/Qwen/Qwen3-30B-A3B-Instruct-2507,max_output,262144,8192,nebius/Qwen/Qwen3-30B-A3B-Instruct-2507
-nebius/Qwen/Qwen3.8-27B,context,1000000,262144,nebius/Qwen/Qwen3.8-27B
-nebius/Qwen/Qwen3.8-27B,max_input,1000000,262144,nebius/Qwen/Qwen3.8-27B
-nebius/deepseek-ai/DeepSeek-V4-Pro-0813,context,1048576,979000,nebius/deepseek-ai/DeepSeek-V4-Pro-0813
-nebius/deepseek-ai/DeepSeek-V4-Pro-0813,max_input,1048576,979000,nebius/deepseek-ai/DeepSeek-V4-Pro-0813
 nebius/google/gemma-3-27b-it,max_input,110000,100000,nebius/google/gemma-3-27b-it
 nebius/google/gemma-3-27b-it,max_output,110000,8192,nebius/google/gemma-3-27b-it
 nebius/moonshotai/Kimi-K3,context,1048576,1024000,nebius/moonshotai/Kimi-K3
@@ -201,8 +198,10 @@ nebius/nvidia/nemotron-3-super-120b-a12b,max_output,262144,32768,nebius/nvidia/n
 nebius/openai/gpt-oss-120b,max_input,131072,124000,nebius/openai/gpt-oss-120b
 nebius/openai/gpt-oss-120b,max_output,131072,8192,nebius/openai/gpt-oss-120b
 nebius/reflection/beam,max_output,1048576,131072,nebius/reflection/beam
-nebius/zai-org/GLM-5.3,context,1048576,1024000,nebius/zai-org/GLM-5.3
+nebius/zai-org/GLM-5.2,max_output,1048576,131072,nebius/zai-org/GLM-5.2
+nebius/zai-org/GLM-5.3,max_output,1024000,131072,nebius/zai-org/GLM-5.3
 nebius/zai-org/GLM-5.3-Flash,context,1048576,1024000,nebius/zai-org/GLM-5.3-Flash
+nebius/zai-org/GLM-5.3-Flash,max_output,1024000,131072,nebius/zai-org/GLM-5.3-Flash
 novita/baai/bge-m3,context,96000,8192,novita-ai/baai/bge-m3
 novita/tencent/hy3,max_input,262144,192000,novita-ai/tencent/hy3
 nvidia.nemotron-super-3-120b,max_output,32000,131072,amazon-bedrock/nvidia.nemotron-super-3-120b
@@ -279,6 +278,8 @@ us.xai.grok-4.7,context,524288,500000,amazon-bedrock/us.xai.grok-4.7
 vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex-anthropic/claude-sonnet-4-6@default
 vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex/claude-sonnet-4-6@default
 vertex_ai/codestral-2,max_output,128000,8192,google-vertex/codestral-2
+vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas,context,1048576,1000000,google-vertex/deepseek-ai/deepseek-v4.1-flash-1017-maas
+vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas,max_output,1048576,384000,google-vertex/deepseek-ai/deepseek-v4.1-flash-1017-maas
 vertex_ai/gemini-4-argon,max_output,1048576,65536,google-vertex/gemini-4-argon
 vertex_ai/gemini-4-carbon,max_output,1048576,65536,google-vertex/gemini-4-carbon
 vertex_ai/gemini-4-hydrogen,max_output,1048576,65536,google-vertex/gemini-4-hydrogen
