@@ -279,7 +279,6 @@ vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex-anthropic/clau
 vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex/claude-sonnet-4-6@default
 vertex_ai/codestral-2,max_output,128000,8192,google-vertex/codestral-2
 vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas,context,1048576,1000000,google-vertex/deepseek-ai/deepseek-v4.1-flash-1017-maas
-vertex_ai/deepseek-ai/deepseek-v4.1-flash-1017-maas,max_output,1048576,384000,google-vertex/deepseek-ai/deepseek-v4.1-flash-1017-maas
 vertex_ai/gemini-4-argon,max_output,1048576,65536,google-vertex/gemini-4-argon
 vertex_ai/gemini-4-carbon,max_output,1048576,65536,google-vertex/gemini-4-carbon
 vertex_ai/gemini-4-hydrogen,max_output,1048576,65536,google-vertex/gemini-4-hydrogen
