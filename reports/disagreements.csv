@@ -259,7 +259,6 @@ together_ai/deepseek-ai/DeepSeek-V4.1-Flash,max_output,1048576,384000,togetherai
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast
 together_ai/meta-models/Muse-Spark-Open-816B-A42B,max_output,1048576,131072,togetherai/meta-models/Muse-Spark-Open-816B-A42B
-together_ai/reflection/Beam-1.0-501B-A23B,max_output,1048576,131072,togetherai/reflection/Beam-1.0-501B-A23B
 together_ai/stepfun-ai/Step-5,max_output,1048576,65536,togetherai/stepfun-ai/Step-5
 together_ai/tencent/Hy4,max_input,1048576,983040,togetherai/tencent/Hy4
 together_ai/tencent/Hy4,max_output,1048576,65536,togetherai/tencent/Hy4
