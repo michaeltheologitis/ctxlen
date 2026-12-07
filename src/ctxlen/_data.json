@@ -7512,7 +7512,6 @@
 "bedrock/xai.grok-4.3":["bedrock",1000000,131072,1000000],
 "bedrock/xai.grok-4.6":["bedrock",500000,null,500000],
 "chutes/Amazon-FMR/Ergo-TEE":["chutes",1048576,131072,1048576],
-"chutes/OpenUncensored/Inkling-2-Mini-Uncensored-TEE":["chutes",262144,65536,262144],
 "chutes/Qwen/Qwen3.5-27B-TEE":["chutes",262144,null,262144],
 "chutes/Qwen/Qwen3.5-397B-A17B-TEE":["chutes",262144,65536,262144],
 "chutes/Qwen/Qwen3.6-27B-TEE":["chutes",262144,65536,262144],
