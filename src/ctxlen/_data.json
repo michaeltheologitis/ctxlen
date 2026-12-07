@@ -8426,6 +8426,7 @@
 "nano-gpt/sakana/fugu-ultra":["nano-gpt",1000000,16384,1000000],
 "nano-gpt/sakana/fugu-ultra-v1.1":["nano-gpt",1000000,16384,1000000],
 "nano-gpt/sarvam-105b":["nano-gpt",131072,4096,131072],
+"nano-gpt/scaledown/toolcall":["nano-gpt",1000000,null,1000000],
 "nano-gpt/shisa-ai/shisa-v2-llama3.3-70b":["nano-gpt",128000,16384,128000],
 "nano-gpt/shisa-ai/shisa-v2.1-llama3.3-70b":["nano-gpt",32768,4096,32768],
 "nano-gpt/sicariussicariistuff/assistant-pepe-32b":["nano-gpt",40960,8192,40960],
