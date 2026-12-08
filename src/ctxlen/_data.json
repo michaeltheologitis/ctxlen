@@ -7531,7 +7531,6 @@
 "chutes/zai-org/GLM-5.1-TEE":["chutes",202752,65535,202752],
 "chutes/zai-org/GLM-5.2-Fast":["chutes",1048576,131072,1048576],
 "chutes/zai-org/GLM-5.2-TEE":["chutes",1048576,65535,1048576],
-"chutes/zai-org/GLM-5.2-W4AFP8-TEE":["chutes",1048576,65535,1048576],
 "chutes/zai-org/GLM-5.3":["chutes",1048576,131072,1048576],
 "cloudflare/@cf/cloudflare/clairic-flash":["cloudflare",65536,null,65536],
 "cloudflare/@cf/daily-co/phonellm-mini-alpha-2":["cloudflare",262140,null,262140],
