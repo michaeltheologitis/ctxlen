@@ -89,7 +89,6 @@ deepinfra/google/gemma-4-26B-A4B-it,max_output,262144,32768,deepinfra/google/gem
 deepinfra/google/gemma-4-31B-it,max_output,262144,32768,deepinfra/google/gemma-4-31B-it
 deepinfra/google/gemma-4-31B-it-Ultra,max_output,131072,8192,deepinfra/google/gemma-4-31B-it-Ultra
 deepinfra/google/gemma-4-31B-it-turbo,max_output,262144,16384,deepinfra/google/gemma-4-31B-it-turbo
-deepinfra/inclusionAI/Ling-3.0-flash,max_output,131072,32768,deepinfra/inclusionAI/Ling-3.0-flash
 deepinfra/meta-llama/Llama-3.3-70B-Instruct-Turbo,max_output,131072,16384,deepinfra/meta-llama/Llama-3.3-70B-Instruct-Turbo
 deepinfra/meta-llama/Llama-4-Scout-17B-16E-Instruct,max_output,327680,16384,deepinfra/meta-llama/Llama-4-Scout-17B-16E-Instruct
 deepinfra/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo,max_output,131072,4096,deepinfra/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo
