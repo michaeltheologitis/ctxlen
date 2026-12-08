@@ -7344,7 +7344,8 @@
 "fal_ai/kandinsky/image-sr/v2":["fal_ai",null,null,null],
 "fal_ai/kandinsky/video-sr/v2":["fal_ai",null,null,null],
 "fal_ai/alibaba/happy-wan/text-to-video":["fal_ai",null,null,null],
-"fal_ai/alibaba/happy-wan/image-to-video":["fal_ai",null,null,null]},
+"fal_ai/alibaba/happy-wan/image-to-video":["fal_ai",null,null,null],
+"databricks/system.ai.amazon-ergo-1-0":["databricks",868928,131072,null]},
 "fills":{
 "aihubmix/claude-fable-5-1":["aihubmix",1000000,128000,1000000],
 "aihubmix/claude-fable-5-2":["aihubmix",1000000,128000,1000000],
