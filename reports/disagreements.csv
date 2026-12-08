@@ -2,8 +2,8 @@ key,field,litellm,models_dev,source
 abliteration/abliterated-model,context,262144,150000,abliteration-ai/abliterated-model
 abliteration/abliterated-model,max_input,262144,150000,abliteration-ai/abliterated-model
 abliteration/abliterated-model,max_output,262134,8192,abliteration-ai/abliterated-model
-aihubmix/doubao-seed-2-0-lite-260428,max_input,256000,224000,aihubmix/doubao-seed-2-0-lite-260428
-aihubmix/doubao-seed-2-0-pro,max_input,256000,224000,aihubmix/doubao-seed-2-0-pro
+aihubmix/doubao-seed-2-0-lite-260428,max_input,256000,229376,aihubmix/doubao-seed-2-0-lite-260428
+aihubmix/doubao-seed-2-0-pro,max_input,256000,229376,aihubmix/doubao-seed-2-0-pro
 aihubmix/glm-5.3,context,1048576,1000000,aihubmix/glm-5.3
 aihubmix/glm-5.3-flash,context,1048576,1000000,aihubmix/glm-5.3-flash
 aihubmix/gpt-5.3-codex,max_input,400000,272000,aihubmix/gpt-5.3-codex
@@ -54,8 +54,8 @@ databricks/databricks-meta-llama-3-3-70b-instruct,max_output,128000,8192,databri
 databricks/system.ai.gemini-4-carbon,max_output,1048576,65536,databricks/system.ai.gemini-4-carbon
 databricks/system.ai.gemini-4-neon,max_output,1048576,65536,databricks/system.ai.gemini-4-neon
 deepinfra/ByteDance/Seed-2.0-code,max_output,256000,131072,deepinfra/ByteDance/Seed-2.0-code
-deepinfra/ByteDance/Seed-2.0-pro,max_input,256000,224000,deepinfra/ByteDance/Seed-2.0-pro
-deepinfra/ByteDance/Seed-2.0-pro,max_output,256000,128000,deepinfra/ByteDance/Seed-2.0-pro
+deepinfra/ByteDance/Seed-2.0-pro,max_input,256000,229376,deepinfra/ByteDance/Seed-2.0-pro
+deepinfra/ByteDance/Seed-2.0-pro,max_output,256000,131072,deepinfra/ByteDance/Seed-2.0-pro
 deepinfra/Qwen/Qwen2.5-72B-Instruct,max_output,32768,8192,deepinfra/Qwen/Qwen2.5-72B-Instruct
 deepinfra/Qwen/Qwen3-14B,max_output,40960,32768,deepinfra/Qwen/Qwen3-14B
 deepinfra/Qwen/Qwen3-235B-A22B-Instruct-2507,max_output,262144,16384,deepinfra/Qwen/Qwen3-235B-A22B-Instruct-2507
