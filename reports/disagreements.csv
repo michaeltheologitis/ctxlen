@@ -39,7 +39,6 @@ cloudflare/@cf/openai/gpt-oss-120b,max_output,128000,16384,cloudflare-workers-ai
 cloudflare/@cf/openai/gpt-oss-20b,max_output,128000,16384,cloudflare-workers-ai/@cf/openai/gpt-oss-20b
 dashscope/glm-5.2,context,1048576,1000000,alibaba/glm-5.2
 dashscope/qwen3.7-max,max_output,65536,131072,alibaba/qwen3.7-max
-dashscope/qwen3.7-plus,max_output,65536,131072,alibaba/qwen3.7-plus
 dashscope/qwen4-max,max_output,131072,262144,alibaba/qwen4-max
 databricks/databricks-claude-sonnet-4-6,max_output,64000,128000,databricks/databricks-claude-sonnet-4-6
 databricks/databricks-gemini-4-argon,max_output,1048576,65536,databricks/databricks-gemini-4-argon
