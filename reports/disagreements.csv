@@ -148,6 +148,7 @@ global.amazon.ergo-1.0,max_input,868928,1048576,amazon-bedrock/global.amazon.erg
 global.anthropic.claude-sonnet-4-6,max_output,64000,128000,amazon-bedrock/global.anthropic.claude-sonnet-4-6
 global.moonshotai.kimi-k3.1,max_input,868928,1048576,amazon-bedrock/global.moonshotai.kimi-k3.1
 global.openai.gpt-6.1-sol,max_input,1000000,922000,amazon-bedrock/global.openai.gpt-6.1-sol
+global.zai.glm-5.4,max_input,872000,1000000,amazon-bedrock/global.zai.glm-5.4
 gmi/Qwen/Qwen3.7-Max,max_input,262144,1000000,gmicloud/Qwen/Qwen3.7-Max
 gmi/moonshotai/Kimi-K2.6,context,262144,65536,gmicloud/moonshotai/Kimi-K2.6
 gmi/moonshotai/Kimi-K2.6,max_input,262144,65536,gmicloud/moonshotai/Kimi-K2.6
@@ -269,6 +270,7 @@ us.moonshotai.kimi-k3.1,max_input,868928,1048576,amazon-bedrock/us.moonshotai.ki
 us.openai.gpt-5.4,max_input,922000,1050000,amazon-bedrock/us.openai.gpt-5.4
 us.openai.gpt-5.5,max_input,922000,1050000,amazon-bedrock/us.openai.gpt-5.5
 us.openai.gpt-6.1-sol,max_input,1000000,922000,amazon-bedrock/us.openai.gpt-6.1-sol
+us.zai.glm-5.4,max_input,872000,1000000,amazon-bedrock/us.zai.glm-5.4
 vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex-anthropic/claude-sonnet-4-6@default
 vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex/claude-sonnet-4-6@default
 vertex_ai/codestral-2,max_output,128000,8192,google-vertex/codestral-2
