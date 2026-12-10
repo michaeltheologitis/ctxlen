@@ -1,19 +1,19 @@
 {
- "built_at": "2026-12-09T18:45:18Z",
+ "built_at": "2026-12-10T01:01:10Z",
  "litellm": {
-  "commit": "bc23c46729f34615fce9218dc35833d65716172c",
-  "json_sha256": "bc273cdd49e0982e1fd82940b999e94d12f00ec16f4a1bd85051461693094551",
+  "commit": "e6c0bef313589bf2e93fb58561908ea81caef38b",
+  "json_sha256": "dee5ad5eb47d417e4f6c9148a079e0ae5cea98214f0fd4d8aadef56f1caa3702",
   "release": "1.112.2"
  },
  "models_dev": {
-  "api_sha256": "8134896cbe6226b484d0833b5b0de4313fcb1d2eb489368c4fcbd8570faabf89",
-  "fetched_at": "2026-12-09T18:45:14Z",
-  "dev_head": "f9af8fe16fc29b2cc94fb14e1cde47add2fb38a2"
+  "api_sha256": "7fc6018ee7e22fd6299a82f33446ea00f022f9bfe08002b5a362534f13d17036",
+  "fetched_at": "2026-12-10T01:01:06Z",
+  "dev_head": "9a48bf56719514fd9f9dd9b8dbdc4a31f734bc1f"
  },
  "rows": {
-  "litellm": 7457,
+  "litellm": 7468,
   "with_input": 5195,
-  "with_output": 4790,
+  "with_output": 4791,
   "with_context": 965,
   "fills": 1385,
   "providers": 201
@@ -35,15 +35,15 @@
  },
  "gate": {
   "previous": {
-   "rows": 7454,
-   "fills": 1380,
+   "rows": 7457,
+   "fills": 1385,
    "providers": 201
   },
   "shrink_limit": 0.25
  },
- "version": "2026.12.9.4",
+ "version": "2026.12.10.1",
  "e4": {
-  "wheel_bytes": 82458,
+  "wheel_bytes": 82588,
   "requires_dist": [
    "Requires-Dist: httpx>=0.28,<1",
    "Requires-Dist: certifi"
@@ -52,22 +52,22 @@
   "sdist_missing": [],
   "probes": {
    "3.13": {
-    "import_ms": 5.789882999998497,
-    "first_lookup_ms": 49.72147400000182,
-    "slowest_later_ms": 0.08889499999753525,
+    "import_ms": 6.227085999999105,
+    "first_lookup_ms": 53.84411700000058,
+    "slowest_later_ms": 0.12662600000012958,
     "gpt_4o": 128000,
     "httpx_loaded": false,
-    "default_lookup_ms": 159.86561400000454,
+    "default_lookup_ms": 189.70498099999844,
     "default_gpt_4o": 128000,
     "network_refused": true
    },
    "3.9": {
-    "import_ms": 10.976605999999833,
-    "first_lookup_ms": 59.72440200000051,
-    "slowest_later_ms": 0.10221400000176573,
+    "import_ms": 13.104426000001723,
+    "first_lookup_ms": 75.81997699999832,
+    "slowest_later_ms": 0.15986900000086735,
     "gpt_4o": 128000,
     "httpx_loaded": false,
-    "default_lookup_ms": 260.25720499999494,
+    "default_lookup_ms": 324.93710099999976,
     "default_gpt_4o": 128000,
     "network_refused": true
    }
