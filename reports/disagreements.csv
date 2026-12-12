@@ -29,6 +29,13 @@ azure_ai/Llama-4-Scout-17B-16E-Instruct,context,10000000,128000,azure-cognitive-
 azure_ai/Llama-4-Scout-17B-16E-Instruct,max_input,10000000,128000,azure-cognitive-services/llama-4-scout-17b-16e-instruct
 azure_ai/Llama-4-Scout-17B-16E-Instruct,max_output,16384,8192,azure-cognitive-services/llama-4-scout-17b-16e-instruct
 azure_ai/model-router,max_output,32768,16384,azure-cognitive-services/model-router
+baseten/meta-models/muse-spark-open,max_output,1048576,131072,baseten/meta-models/muse-spark-open
+baseten/moonshotai/Kimi-K3,max_output,262144,131072,baseten/moonshotai/Kimi-K3
+baseten/moonshotai/Kimi-K3.1-Pro,max_output,1048576,131072,baseten/moonshotai/Kimi-K3.1-Pro
+baseten/zai-org/GLM-5.2,max_output,262144,131072,baseten/zai-org/GLM-5.2
+baseten/zai-org/GLM-5.3,max_output,262144,131072,baseten/zai-org/GLM-5.3
+baseten/zai-org/GLM-5.3-Fast,max_output,262144,131072,baseten/zai-org/GLM-5.3-Fast
+baseten/zai-org/GLM-5.4,max_output,262144,131072,baseten/zai-org/GLM-5.4
 cerebras/gpt-oss-120b,max_output,32768,40960,cerebras/gpt-oss-120b
 cerebras/qwen-3.8-27b,context,98304,131072,cerebras/qwen-3.8-27b
 cerebras/qwen-3.8-27b,max_input,65536,131072,cerebras/qwen-3.8-27b
