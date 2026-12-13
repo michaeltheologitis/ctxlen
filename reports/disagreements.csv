@@ -179,10 +179,6 @@ in.moonshotai.kimi-k3.1,max_input,868928,1048576,amazon-bedrock/in.moonshotai.ki
 jp.anthropic.claude-sonnet-4-6,max_output,64000,128000,amazon-bedrock/jp.anthropic.claude-sonnet-4-6
 minimax.minimax-m2.5,max_output,8000,98304,amazon-bedrock/minimax.minimax-m2.5
 minimax/MiniMax-M3,max_output,128000,524288,minimax/MiniMax-M3
-mistral.ministral-3-14b-instruct,max_output,8000,4096,amazon-bedrock/mistral.ministral-3-14b-instruct
-mistral.ministral-3-3b-instruct,context,136000,256000,amazon-bedrock/mistral.ministral-3-3b-instruct
-mistral.ministral-3-3b-instruct,max_input,128000,256000,amazon-bedrock/mistral.ministral-3-3b-instruct
-mistral.ministral-3-8b-instruct,max_output,8000,4096,amazon-bedrock/mistral.ministral-3-8b-instruct
 mistral.mistral-large-3-675b-instruct,max_output,32000,8192,amazon-bedrock/mistral.mistral-large-3-675b-instruct
 mistral.pixtral-large-2502-v1:0,max_output,16384,8192,amazon-bedrock/mistral.pixtral-large-2502-v1:0
 mistral/ministral-3b-2512,context,262144,131072,mistral/ministral-3b-2512
