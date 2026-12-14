@@ -29,6 +29,7 @@ azure_ai/Llama-4-Scout-17B-16E-Instruct,context,10000000,128000,azure-cognitive-
 azure_ai/Llama-4-Scout-17B-16E-Instruct,max_input,10000000,128000,azure-cognitive-services/llama-4-scout-17b-16e-instruct
 azure_ai/Llama-4-Scout-17B-16E-Instruct,max_output,16384,8192,azure-cognitive-services/llama-4-scout-17b-16e-instruct
 azure_ai/model-router,max_output,32768,16384,azure-cognitive-services/model-router
+baseten/deepseek-ai/DeepSeek-V4-Pro-0813,max_output,262144,384000,baseten/deepseek-ai/DeepSeek-V4-Pro-0813
 baseten/meta-models/muse-spark-open,max_output,1048576,131072,baseten/meta-models/muse-spark-open
 baseten/moonshotai/Kimi-K3,max_output,262144,131072,baseten/moonshotai/Kimi-K3
 baseten/moonshotai/Kimi-K3.1-Pro,max_output,1048576,131072,baseten/moonshotai/Kimi-K3.1-Pro
@@ -117,6 +118,7 @@ fireworks_ai/accounts/fireworks/models/glm-5p3,max_output,128000,262144,firework
 fireworks_ai/accounts/fireworks/models/glm-5p3-flash,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/glm-5p3-flash
 fireworks_ai/accounts/fireworks/models/glm-5p3-flash,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/glm-5p3-flash
 fireworks_ai/accounts/fireworks/models/minimax-m3p1-flash,max_output,1048576,524288,fireworks-ai/accounts/fireworks/models/minimax-m3p1-flash
+fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4,max_output,32768,128000,fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash-us
 fireworks_ai/accounts/fireworks/routers/deepseek-flash-latest,context,1048576,1000000,fireworks-ai/accounts/fireworks/routers/deepseek-flash-latest
 fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot,context,1048576,1000000,fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot
@@ -150,6 +152,7 @@ fireworks_ai/accounts/fireworks/routers/glm-flash-latest,context,1048576,1048573
 fireworks_ai/accounts/fireworks/routers/glm-flash-latest,max_output,1048576,131072,fireworks-ai/accounts/fireworks/routers/glm-flash-latest
 fireworks_ai/accounts/fireworks/routers/glm-latest,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/glm-latest
 fireworks_ai/accounts/fireworks/routers/glm-latest,max_output,128000,262144,fireworks-ai/accounts/fireworks/routers/glm-latest
+fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot,max_output,32768,128000,fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot
 friendliai/google/gemma-4-31B-it,max_output,262144,32768,friendli/google/gemma-4-31B-it
 friendliai/zai-org/GLM-5.2,max_output,1048576,131072,friendli/zai-org/GLM-5.2
 friendliai/zai-org/GLM-5.3,max_output,1048576,131072,friendli/zai-org/GLM-5.3
