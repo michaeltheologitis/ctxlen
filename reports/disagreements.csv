@@ -45,6 +45,7 @@ baseten/moonshotai/Kimi-K3.1-Pro,max_output,1048576,131072,baseten/moonshotai/Ki
 baseten/zai-org/GLM-5.2,max_output,262144,131072,baseten/zai-org/GLM-5.2
 baseten/zai-org/GLM-5.3,max_output,262144,131072,baseten/zai-org/GLM-5.3
 baseten/zai-org/GLM-5.3-Fast,max_output,262144,131072,baseten/zai-org/GLM-5.3-Fast
+baseten/zai-org/GLM-5.3-Flash,max_output,131072,524288,baseten/zai-org/GLM-5.3-Flash
 baseten/zai-org/GLM-5.4,max_output,262144,131072,baseten/zai-org/GLM-5.4
 cerebras/gpt-oss-120b,max_output,32768,40960,cerebras/gpt-oss-120b
 cerebras/qwen-3.8-27b,context,98304,131072,cerebras/qwen-3.8-27b
@@ -277,6 +278,7 @@ together_ai/deepseek-ai/DeepSeek-V4.1-Flash,max_output,1048576,384000,togetherai
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot
+together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214
 together_ai/meta-models/Muse-Spark-Open-816B-A42B,max_output,1048576,131072,togetherai/meta-models/Muse-Spark-Open-816B-A42B
 together_ai/stepfun-ai/Step-5,max_output,1048576,65536,togetherai/stepfun-ai/Step-5
 together_ai/tencent/Hy4,max_input,1048576,983040,togetherai/tencent/Hy4
