@@ -59,6 +59,7 @@ dashscope/glm-5.2-fast-preview,context,1048576,1000000,alibaba/glm-5.2-fast-prev
 dashscope/qwen3.7-max,max_output,65536,131072,alibaba/qwen3.7-max
 dashscope/qwen4-max,max_output,131072,262144,alibaba/qwen4-max
 databricks/databricks-claude-sonnet-4-6,max_output,64000,128000,databricks/databricks-claude-sonnet-4-6
+databricks/databricks-deepseek-v4-1-flash-1017-fast,context,1048576,1000000,databricks/databricks-deepseek-v4-1-flash-1017-fast
 databricks/databricks-gemini-4-argon,max_output,1048576,65536,databricks/databricks-gemini-4-argon
 databricks/databricks-gemma-3-12b,max_output,32000,8192,databricks/databricks-gemma-3-12b
 databricks/databricks-gpt-oss-120b,max_output,131072,25000,databricks/databricks-gpt-oss-120b
@@ -120,7 +121,6 @@ deepinfra/zai-org/GLM-5.2,max_output,1048576,32768,deepinfra/zai-org/GLM-5.2
 deepinfra/zai-org/GLM-5.3-Flash,max_output,1048576,131072,deepinfra/zai-org/GLM-5.3-Flash
 deepseek.v3.2,max_input,156000,163840,amazon-bedrock/deepseek.v3.2
 deepseek.v3.2,max_output,8000,81920,amazon-bedrock/deepseek.v3.2
-empiriolabs/step-5-preview,max_output,131072,64000,empiriolabs/step-5-preview
 eu.anthropic.claude-sonnet-4-6,max_output,64000,128000,amazon-bedrock/eu.anthropic.claude-sonnet-4-6
 eu.mistral.pixtral-large-2502-v1:0,max_output,16384,8192,amazon-bedrock/eu.mistral.pixtral-large-2502-v1:0
 fireworks_ai/accounts/fireworks/models/glm-5p3,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/glm-5p3
