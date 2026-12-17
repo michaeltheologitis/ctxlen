@@ -55,6 +55,12 @@ cloudflare/@cf/google/gemma-4-26b-a4b-it,max_output,256000,16384,cloudflare-work
 cloudflare/@cf/meta/llama-4-scout-17b-16e-instruct,max_output,131000,16384,cloudflare-workers-ai/@cf/meta/llama-4-scout-17b-16e-instruct
 cloudflare/@cf/openai/gpt-oss-120b,max_output,128000,16384,cloudflare-workers-ai/@cf/openai/gpt-oss-120b
 cloudflare/@cf/openai/gpt-oss-20b,max_output,128000,16384,cloudflare-workers-ai/@cf/openai/gpt-oss-20b
+crusoe/Qwen/Qwen3.8-27B,max_output,262144,131072,crusoe/Qwen/Qwen3.8-27B
+crusoe/deepseek-ai/DeepSeek-V4.1-Flash,context,1048576,1000000,crusoe/deepseek-ai/DeepSeek-V4.1-Flash
+crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B,context,262144,256000,crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B
+crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B,max_output,262144,65536,crusoe/nvidia/Nemotron-3-Nano-Omni-Reasoning-30B-A3B
+crusoe/zai-org/GLM-5.3,max_input,786432,1000000,crusoe/zai-org/GLM-5.3
+crusoe/zai-org/GLM-5.3-Flash,max_output,1048576,131072,crusoe/zai-org/GLM-5.3-Flash
 dashscope/glm-5.2,context,1048576,1000000,alibaba/glm-5.2
 dashscope/glm-5.2-fast-preview,context,1048576,1000000,alibaba/glm-5.2-fast-preview
 dashscope/qwen3.7-max,max_output,65536,131072,alibaba/qwen3.7-max
