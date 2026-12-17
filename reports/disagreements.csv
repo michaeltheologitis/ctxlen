@@ -129,6 +129,7 @@ fireworks_ai/accounts/fireworks/models/glm-5p3,max_output,128000,262144,firework
 fireworks_ai/accounts/fireworks/models/glm-5p3-flash,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/glm-5p3-flash
 fireworks_ai/accounts/fireworks/models/glm-5p3-flash,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/glm-5p3-flash
 fireworks_ai/accounts/fireworks/models/minimax-m3p1-flash,max_output,1048576,524288,fireworks-ai/accounts/fireworks/models/minimax-m3p1-flash
+fireworks_ai/accounts/fireworks/models/minimax-m4,max_output,1048576,262144,fireworks-ai/accounts/fireworks/models/minimax-m4
 fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4,max_output,32768,128000,fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash-us
 fireworks_ai/accounts/fireworks/routers/deepseek-flash-latest,context,1048576,1000000,fireworks-ai/accounts/fireworks/routers/deepseek-flash-latest
