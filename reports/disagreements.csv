@@ -29,6 +29,7 @@ azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8,max_output,1000000,16384,azure-c
 azure_ai/Llama-4-Scout-17B-16E-Instruct,context,10000000,128000,azure-cognitive-services/llama-4-scout-17b-16e-instruct
 azure_ai/Llama-4-Scout-17B-16E-Instruct,max_input,10000000,128000,azure-cognitive-services/llama-4-scout-17b-16e-instruct
 azure_ai/Llama-4-Scout-17B-16E-Instruct,max_output,16384,8192,azure-cognitive-services/llama-4-scout-17b-16e-instruct
+azure_ai/Phi-4-mini-reasoning,context,131072,128000,azure-cognitive-services/phi-4-mini-reasoning
 azure_ai/deepseek-v4.1-flash,max_output,384000,128000,azure-cognitive-services/deepseek-v4.1-flash
 azure_ai/mistral-large-3,context,256000,128000,azure-cognitive-services/mistral-large-3
 azure_ai/mistral-large-3,max_input,256000,128000,azure-cognitive-services/mistral-large-3
@@ -180,6 +181,7 @@ gemini/gemini-3.5-live-translate-preview,max_input,131072,16384,google/gemini-3.
 gemini/gemini-4-carbon,max_output,1048576,32768,google/gemini-4-carbon
 gemini/gemini-4-hydrogen,max_output,1048576,65536,google/gemini-4-hydrogen
 gemini/gemini-4-neon,max_output,1048576,65536,google/gemini-4-neon
+gemini/gemini-helium,max_output,1048576,65536,google/gemini-helium
 gemini/lyria-3-clip-preview,max_output,8192,65536,google/lyria-3-clip-preview
 gemini/lyria-3-pro-preview,max_output,8192,65536,google/lyria-3-pro-preview
 global.amazon.ergo-1.0,max_input,868928,1048576,amazon-bedrock/global.amazon.ergo-1.0
@@ -287,6 +289,7 @@ together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017,max_output,1048576,384000,toget
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214
+together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast
 together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot,max_output,1048576,384000,togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot
 together_ai/meta-models/Muse-Spark-Open-816B-A42B,max_output,1048576,131072,togetherai/meta-models/Muse-Spark-Open-816B-A42B
 together_ai/stepfun-ai/Step-5,max_output,1048576,65536,togetherai/stepfun-ai/Step-5
