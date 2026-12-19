@@ -1,7 +1,4 @@
 key,field,litellm,models_dev,source
-abliteration/abliterated-model,context,262144,150000,abliteration-ai/abliterated-model
-abliteration/abliterated-model,max_input,262144,150000,abliteration-ai/abliterated-model
-abliteration/abliterated-model,max_output,262134,8192,abliteration-ai/abliterated-model
 aihubmix/doubao-seed-2-0-lite-260428,max_input,256000,229376,aihubmix/doubao-seed-2-0-lite-260428
 aihubmix/doubao-seed-2-0-pro,max_input,256000,229376,aihubmix/doubao-seed-2-0-pro
 aihubmix/glm-5.3,context,1048576,1000000,aihubmix/glm-5.3
@@ -239,7 +236,6 @@ nvidia.nemotron-super-3-120b,max_output,32000,131072,amazon-bedrock/nvidia.nemot
 nvidia_nim/minimaxai/minimax-m3.1-flash,context,1048576,262144,nvidia/minimaxai/minimax-m3.1-flash
 nvidia_nim/minimaxai/minimax-m3.1-flash,max_input,1048576,262144,nvidia/minimaxai/minimax-m3.1-flash
 nvidia_nim/nvidia/nemotron-3-ultra-550b-a55b,max_output,32768,65536,nvidia/nvidia/nemotron-3-ultra-550b-a55b
-nvidia_nim/nvidia/nemotron-3.5-super-vl-120b-a12b,max_output,131072,8192,nvidia/nvidia/nemotron-3.5-super-vl-120b-a12b
 oci/meta.llama-4-maverick-17b-128e-instruct-fp8,context,1048576,512000,oci/meta.llama-4-maverick-17b-128e-instruct-fp8
 oci/meta.llama-4-maverick-17b-128e-instruct-fp8,max_input,1048576,512000,oci/meta.llama-4-maverick-17b-128e-instruct-fp8
 oci/meta.llama-4-maverick-17b-128e-instruct-fp8,max_output,8192,4000,oci/meta.llama-4-maverick-17b-128e-instruct-fp8
