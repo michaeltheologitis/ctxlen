@@ -148,6 +148,7 @@ fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot,context,1048576,
 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot,max_output,1048576,131072,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot
 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-spot
 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot,max_output,1048576,131072,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-spot
+fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast,max_output,1048576,131072,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast
 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-us
 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us,max_output,1048576,131072,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-us
 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-us-spot
