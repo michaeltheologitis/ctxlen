@@ -7635,7 +7635,9 @@
 "runwayml/muse_image_2":["runwayml",null,null,null],
 "wandb/Qwen/Qwen4-35B-A3B":["wandb",1048576,1048576,1048576],
 "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214":["wandb",1049000,1048576,null],
-"fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast":["fireworks_ai",1048576,1048576,1048576]},
+"fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast":["fireworks_ai",1048576,1048576,1048576],
+"fal_ai/tbc/mischief/mischief-1/image-to-video":["fal_ai",null,null,null],
+"fal_ai/tbc/mischief/mischief-2/image-to-video":["fal_ai",null,null,null]},
 "fills":{
 "abliteration/abliterated-model-large-flash-v2":["abliteration",1048576,262144,1048576],
 "aihubmix/claude-fable-5-1":["aihubmix",1000000,128000,1000000],
