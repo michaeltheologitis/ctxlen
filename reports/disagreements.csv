@@ -171,6 +171,7 @@ fireworks_ai/accounts/fireworks/routers/glm-flash-latest,context,1048576,1048573
 fireworks_ai/accounts/fireworks/routers/glm-flash-latest,max_output,1048576,131072,fireworks-ai/accounts/fireworks/routers/glm-flash-latest
 fireworks_ai/accounts/fireworks/routers/glm-latest,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/glm-latest
 fireworks_ai/accounts/fireworks/routers/glm-latest,max_output,128000,262144,fireworks-ai/accounts/fireworks/routers/glm-latest
+fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot,max_output,1048576,524288,fireworks-ai/accounts/fireworks/routers/minimax-m3p1-flash-spot
 fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot,max_output,32768,128000,fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot
 friendliai/google/gemma-4-31B-it,max_output,262144,32768,friendli/google/gemma-4-31B-it
 friendliai/zai-org/GLM-5.2,max_output,1048576,131072,friendli/zai-org/GLM-5.2
