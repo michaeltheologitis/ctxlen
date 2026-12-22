@@ -120,7 +120,8 @@ deepinfra/meta-llama/Meta-Llama-3.1-8B-Instruct-Turbo,max_output,131072,4096,dee
 deepinfra/mistralai/Mistral-Small-24B-Instruct-2501,max_output,32768,16384,deepinfra/mistralai/Mistral-Small-24B-Instruct-2501
 deepinfra/mistralai/Mistral-Small-3.2-24B-Instruct-2506,max_output,128000,16384,deepinfra/mistralai/Mistral-Small-3.2-24B-Instruct-2506
 deepinfra/moonshotai/Kimi-K2.6,max_output,262144,16384,deepinfra/moonshotai/Kimi-K2.6
-deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B,max_output,262144,16384,deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B
+deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B,max_output,262144,128000,deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B
+deepinfra/thinkingmachines/Inkling-Small,max_output,524288,262144,deepinfra/thinkingmachines/Inkling-Small
 deepinfra/zai-org/GLM-4.6,max_output,202752,131072,deepinfra/zai-org/GLM-4.6
 deepinfra/zai-org/GLM-4.7,max_output,202752,131072,deepinfra/zai-org/GLM-4.7
 deepinfra/zai-org/GLM-5.2,max_output,1048576,131072,deepinfra/zai-org/GLM-5.2
@@ -138,10 +139,6 @@ fireworks_ai/accounts/fireworks/models/minimax-m4,max_output,1048576,262144,fire
 fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4,max_output,32768,128000,fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash-us
-fireworks_ai/accounts/fireworks/routers/deepseek-flash-latest,context,1048576,1000000,fireworks-ai/accounts/fireworks/routers/deepseek-flash-latest
-fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot,context,1048576,1000000,fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-spot
-fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast,context,1048576,1000000,fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast
-fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot,context,1048576,1000000,fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot
 fireworks_ai/accounts/fireworks/routers/glm-5p3-fast,context,1048576,1048572,fireworks-ai/accounts/fireworks/routers/glm-5p3-fast
 fireworks_ai/accounts/fireworks/routers/glm-5p3-fast,max_output,1048576,262144,fireworks-ai/accounts/fireworks/routers/glm-5p3-fast
 fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/glm-5p3-flash-flex
@@ -190,7 +187,6 @@ global.amazon.ergo-1.0,max_input,868928,1048576,amazon-bedrock/global.amazon.erg
 global.anthropic.claude-sonnet-4-6,max_output,64000,128000,amazon-bedrock/global.anthropic.claude-sonnet-4-6
 global.moonshotai.kimi-k3.1,max_input,868928,1048576,amazon-bedrock/global.moonshotai.kimi-k3.1
 global.openai.gpt-6.1-sol,max_input,1000000,922000,amazon-bedrock/global.openai.gpt-6.1-sol
-global.zai.glm-5.3,max_input,872000,1000000,amazon-bedrock/global.zai.glm-5.3
 global.zai.glm-5.4,max_input,872000,1000000,amazon-bedrock/global.zai.glm-5.4
 gmi/Qwen/Qwen3.7-Max,max_input,262144,1000000,gmicloud/Qwen/Qwen3.7-Max
 gmi/moonshotai/Kimi-K2.6,context,262144,65536,gmicloud/moonshotai/Kimi-K2.6
@@ -307,7 +303,6 @@ us.moonshotai.kimi-k3.1,max_input,868928,1048576,amazon-bedrock/us.moonshotai.ki
 us.openai.gpt-5.4,max_input,922000,1050000,amazon-bedrock/us.openai.gpt-5.4
 us.openai.gpt-5.5,max_input,922000,1050000,amazon-bedrock/us.openai.gpt-5.5
 us.openai.gpt-6.1-sol,max_input,1000000,922000,amazon-bedrock/us.openai.gpt-6.1-sol
-us.zai.glm-5.3,max_input,872000,1000000,amazon-bedrock/us.zai.glm-5.3
 us.zai.glm-5.4,max_input,872000,1000000,amazon-bedrock/us.zai.glm-5.4
 vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex-anthropic/claude-sonnet-4-6@default
 vertex_ai/claude-sonnet-4-6,max_output,64000,128000,google-vertex/claude-sonnet-4-6@default
