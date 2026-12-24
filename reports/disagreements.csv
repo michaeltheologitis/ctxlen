@@ -64,7 +64,6 @@ dashscope/glm-5.2-fast-preview,context,1048576,1000000,alibaba/glm-5.2-fast-prev
 dashscope/qwen3.7-max,max_output,65536,131072,alibaba/qwen3.7-max
 dashscope/qwen4-max,max_output,131072,262144,alibaba/qwen4-max
 databricks/databricks-claude-sonnet-4-6,max_output,64000,128000,databricks/databricks-claude-sonnet-4-6
-databricks/databricks-deepseek-v4-1-flash-1017-fast,context,1048576,1000000,databricks/databricks-deepseek-v4-1-flash-1017-fast
 databricks/databricks-deepseek-v4-1-flash-1214-fast,context,1048576,1000000,databricks/databricks-deepseek-v4-1-flash-1214-fast
 databricks/databricks-gemini-4-argon,max_output,1048576,65536,databricks/databricks-gemini-4-argon
 databricks/databricks-gemma-3-12b,max_output,32000,8192,databricks/databricks-gemma-3-12b
@@ -77,6 +76,7 @@ databricks/databricks-meta-llama-3-1-8b-instruct,max_output,128000,8192,databric
 databricks/databricks-meta-llama-3-3-70b-instruct,max_output,128000,8192,databricks/databricks-meta-llama-3-3-70b-instruct
 databricks/system.ai.gemini-4-carbon,max_output,1048576,65536,databricks/system.ai.gemini-4-carbon
 databricks/system.ai.gemini-4-neon,max_output,1048576,65536,databricks/system.ai.gemini-4-neon
+databricks/system.ai.gemini-helium,max_output,1048576,65536,databricks/system.ai.gemini-helium
 deepinfra/ByteDance/Seed-2.0-code,max_output,256000,131072,deepinfra/ByteDance/Seed-2.0-code
 deepinfra/ByteDance/Seed-2.0-pro,max_input,256000,229376,deepinfra/ByteDance/Seed-2.0-pro
 deepinfra/ByteDance/Seed-2.0-pro,max_output,256000,131072,deepinfra/ByteDance/Seed-2.0-pro
@@ -121,7 +121,6 @@ deepinfra/mistralai/Mistral-Small-24B-Instruct-2501,max_output,32768,16384,deepi
 deepinfra/mistralai/Mistral-Small-3.2-24B-Instruct-2506,max_output,128000,16384,deepinfra/mistralai/Mistral-Small-3.2-24B-Instruct-2506
 deepinfra/moonshotai/Kimi-K2.6,max_output,262144,16384,deepinfra/moonshotai/Kimi-K2.6
 deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B,max_output,262144,128000,deepinfra/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B
-deepinfra/thinkingmachines/Inkling-Small,max_output,524288,262144,deepinfra/thinkingmachines/Inkling-Small
 deepinfra/zai-org/GLM-4.6,max_output,202752,131072,deepinfra/zai-org/GLM-4.6
 deepinfra/zai-org/GLM-4.7,max_output,202752,131072,deepinfra/zai-org/GLM-4.7
 deepinfra/zai-org/GLM-5.2,max_output,1048576,131072,deepinfra/zai-org/GLM-5.2
@@ -137,8 +136,7 @@ fireworks_ai/accounts/fireworks/models/glm-5p3-flash,max_output,1048576,131072,f
 fireworks_ai/accounts/fireworks/models/minimax-m3p1-flash,max_output,1048576,524288,fireworks-ai/accounts/fireworks/models/minimax-m3p1-flash
 fireworks_ai/accounts/fireworks/models/minimax-m4,max_output,1048576,262144,fireworks-ai/accounts/fireworks/models/minimax-m4
 fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4,max_output,32768,128000,fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4
-fireworks_ai/accounts/fireworks/models/qwen4-max,context,1048576,262144,fireworks-ai/accounts/fireworks/models/qwen4-max
-fireworks_ai/accounts/fireworks/models/qwen4-max,max_input,1048576,262144,fireworks-ai/accounts/fireworks/models/qwen4-max
+fireworks_ai/accounts/fireworks/models/qwen4-max,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/qwen4-max
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash-us
 fireworks_ai/accounts/fireworks/routers/glm-5p3-fast,context,1048576,1048572,fireworks-ai/accounts/fireworks/routers/glm-5p3-fast
@@ -172,8 +170,7 @@ fireworks_ai/accounts/fireworks/routers/glm-latest,context,1048576,1048573,firew
 fireworks_ai/accounts/fireworks/routers/glm-latest,max_output,128000,262144,fireworks-ai/accounts/fireworks/routers/glm-latest
 fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot,max_output,1048576,524288,fireworks-ai/accounts/fireworks/routers/minimax-m3p1-flash-spot
 fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot,max_output,32768,128000,fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot
-fireworks_ai/accounts/fireworks/routers/qwen4-max-spot,context,1048576,262144,fireworks-ai/accounts/fireworks/routers/qwen4-max-spot
-fireworks_ai/accounts/fireworks/routers/qwen4-max-spot,max_input,1048576,262144,fireworks-ai/accounts/fireworks/routers/qwen4-max-spot
+fireworks_ai/accounts/fireworks/routers/qwen4-max-spot,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/qwen4-max-spot
 friendliai/google/gemma-4-31B-it,max_output,262144,32768,friendli/google/gemma-4-31B-it
 friendliai/zai-org/GLM-5.2,max_output,1048576,131072,friendli/zai-org/GLM-5.2
 friendliai/zai-org/GLM-5.3,max_output,1048576,131072,friendli/zai-org/GLM-5.3
@@ -181,7 +178,7 @@ friendliai/zai-org/GLM-5.3-Flash,max_output,1048576,131072,friendli/zai-org/GLM-
 friendliai/zai-org/GLM-5.4,max_output,1048576,131072,friendli/zai-org/GLM-5.4
 gemini/gemini-3.5-live-translate-preview,context,131072,16384,google/gemini-3.5-live-translate-preview
 gemini/gemini-3.5-live-translate-preview,max_input,131072,16384,google/gemini-3.5-live-translate-preview
-gemini/gemini-4-carbon,max_output,1048576,32768,google/gemini-4-carbon
+gemini/gemini-4-carbon,max_output,1048576,65536,google/gemini-4-carbon
 gemini/gemini-4-hydrogen,max_output,1048576,65536,google/gemini-4-hydrogen
 gemini/gemini-4-neon,max_output,1048576,65536,google/gemini-4-neon
 gemini/gemini-helium,max_output,1048576,65536,google/gemini-helium
