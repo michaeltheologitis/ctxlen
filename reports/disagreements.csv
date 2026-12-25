@@ -133,6 +133,7 @@ fireworks_ai/accounts/fireworks/models/glm-5p3,context,1048576,1048573,fireworks
 fireworks_ai/accounts/fireworks/models/glm-5p3,max_output,128000,262144,fireworks-ai/accounts/fireworks/models/glm-5p3
 fireworks_ai/accounts/fireworks/models/glm-5p3-flash,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/glm-5p3-flash
 fireworks_ai/accounts/fireworks/models/glm-5p3-flash,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/glm-5p3-flash
+fireworks_ai/accounts/fireworks/models/glm-5p4,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/glm-5p4
 fireworks_ai/accounts/fireworks/models/minimax-m3p1-flash,max_output,1048576,524288,fireworks-ai/accounts/fireworks/models/minimax-m3p1-flash
 fireworks_ai/accounts/fireworks/models/minimax-m4,max_output,1048576,262144,fireworks-ai/accounts/fireworks/models/minimax-m4
 fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4,max_output,32768,128000,fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4
@@ -203,8 +204,6 @@ minimax/MiniMax-M3,max_output,128000,524288,minimax/MiniMax-M3
 mistral.mistral-large-3-675b-instruct,max_output,32000,8192,amazon-bedrock/mistral.mistral-large-3-675b-instruct
 mistral.pixtral-large-2502-v1:0,max_output,16384,8192,amazon-bedrock/mistral.pixtral-large-2502-v1:0
 mistral/mistral-embed,context,8192,8000,mistral/mistral-embed
-mistral/mistral-large-4,max_output,1048576,262144,mistral/mistral-large-4
-mistral/mistral-large-latest,max_output,1048576,262144,mistral/mistral-large-latest
 morph/morph-v3-fast,context,16000,262144,morph/morph-v3-fast
 morph/morph-v3-fast,max_input,16000,262144,morph/morph-v3-fast
 morph/morph-v3-fast,max_output,16000,131072,morph/morph-v3-fast
