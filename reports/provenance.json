@@ -1,14 +1,14 @@
 {
- "built_at": "2026-12-27T06:46:00Z",
+ "built_at": "2026-12-27T12:45:41Z",
  "litellm": {
-  "commit": "dc7f9dc1faba35ec4df45c9f183dc203cffadf95",
+  "commit": "af0e5fda2e66a4ff370a6217646ecf7d3aa39e63",
   "json_sha256": "c1f83d219c606758da6660773ed40493aa3568111a9d00deceab9175695c5e93",
   "release": "1.115.0"
  },
  "models_dev": {
-  "api_sha256": "e5b26a43a6a76aaefdcb8c3803f11e873ca8d364a52c40e17b3b0fc6f78d2172",
-  "fetched_at": "2026-12-27T06:45:57Z",
-  "dev_head": "df6a5cb22de182bb2b4d420d2088ff751c9da158"
+  "api_sha256": "e69445bb3efb784d54ab45d3524c3a401db848809e54d73eaaa26dcad472a0a5",
+  "fetched_at": "2026-12-27T12:45:38Z",
+  "dev_head": "60e5bf762d10c8a55511414a6684eef0555bc103"
  },
  "rows": {
   "litellm": 7917,
@@ -36,14 +36,14 @@
  "gate": {
   "previous": {
    "rows": 7917,
-   "fills": 1402,
+   "fills": 1410,
    "providers": 204
   },
   "shrink_limit": 0.25
  },
- "version": "2026.12.27.2",
+ "version": "2026.12.27.3",
  "e4": {
-  "wheel_bytes": 86075,
+  "wheel_bytes": 86076,
   "requires_dist": [
    "Requires-Dist: httpx>=0.28,<1",
    "Requires-Dist: certifi"
@@ -52,22 +52,22 @@
   "sdist_missing": [],
   "probes": {
    "3.13": {
-    "import_ms": 4.812817000001246,
-    "first_lookup_ms": 44.33024099999727,
-    "slowest_later_ms": 0.08673600000008719,
+    "import_ms": 4.7474919999785925,
+    "first_lookup_ms": 42.92147400002477,
+    "slowest_later_ms": 0.08550100000093153,
     "gpt_4o": 128000,
     "httpx_loaded": false,
-    "default_lookup_ms": 150.39868399999534,
+    "default_lookup_ms": 150.35691499997483,
     "default_gpt_4o": 128000,
     "network_refused": true
    },
    "3.9": {
-    "import_ms": 9.979669999999885,
-    "first_lookup_ms": 58.14611699999972,
-    "slowest_later_ms": 0.09917900000289137,
+    "import_ms": 9.83476599998312,
+    "first_lookup_ms": 56.2738180000224,
+    "slowest_later_ms": 0.09916300001577838,
     "gpt_4o": 128000,
     "httpx_loaded": false,
-    "default_lookup_ms": 252.75931100000548,
+    "default_lookup_ms": 241.90053900002795,
     "default_gpt_4o": 128000,
     "network_refused": true
    }
