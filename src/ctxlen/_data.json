@@ -7932,7 +7932,8 @@
 "opencode/jev-1.13":["opencode",64000,null,null],
 "opencode/jev-1.13-free":["opencode",64000,null,null],
 "opencode/jev-1.14":["opencode",64000,null,null],
-"opencode/jev-1.16":["opencode",64000,null,null]},
+"opencode/jev-1.16":["opencode",64000,null,null],
+"fireworks_ai/accounts/fireworks/routers/glm-5p4-spot":["fireworks_ai",1048576,128000,null]},
 "fills":{
 "aihubmix/claude-fable-5-1":["aihubmix",1000000,128000,1000000],
 "aihubmix/claude-fable-5-2":["aihubmix",1000000,128000,1000000],
