@@ -7978,6 +7978,7 @@
 "aihubmix/gemini-4-carbon":["aihubmix",1048576,65536,1048576],
 "aihubmix/gemini-4-hydrogen":["aihubmix",1048576,65536,1048576],
 "aihubmix/gemini-4-neon":["aihubmix",1048576,65536,1048576],
+"aihubmix/gemini-helium":["aihubmix",1048576,65536,1048576],
 "aihubmix/gemma-4-26b-a4b-it-free":["aihubmix",262144,32768,262144],
 "aihubmix/gemma-4-31b-it-free":["aihubmix",262144,32768,262144],
 "aihubmix/glm-4.5v":["aihubmix",65536,16384,65536],
