@@ -305,6 +305,7 @@ vertex_ai/gemini-4-argon,max_output,1048576,65536,google-vertex/gemini-4-argon
 vertex_ai/gemini-4-carbon,max_output,1048576,65536,google-vertex/gemini-4-carbon
 vertex_ai/gemini-4-hydrogen,max_output,1048576,65536,google-vertex/gemini-4-hydrogen
 vertex_ai/gemini-4-neon,max_output,1048576,65536,google-vertex/gemini-4-neon
+vertex_ai/gemini-helium,max_output,1048576,65536,google-vertex/gemini-helium
 vertex_ai/meta/llama-4-maverick-17b-128e-instruct-maas,context,1000000,524288,google-vertex/meta/llama-4-maverick-17b-128e-instruct-maas
 vertex_ai/meta/llama-4-maverick-17b-128e-instruct-maas,max_input,1000000,524288,google-vertex/meta/llama-4-maverick-17b-128e-instruct-maas
 vertex_ai/meta/llama-4-maverick-17b-128e-instruct-maas,max_output,1000000,8192,google-vertex/meta/llama-4-maverick-17b-128e-instruct-maas
