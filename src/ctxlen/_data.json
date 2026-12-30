@@ -8890,6 +8890,7 @@
 "nano-gpt/nanogpt/coding-router:low":["nano-gpt",1000000,128000,1000000],
 "nano-gpt/nanogpt/coding-router:max":["nano-gpt",1000000,128000,1000000],
 "nano-gpt/nanogpt/coding-router:medium":["nano-gpt",1000000,128000,1000000],
+"nano-gpt/nipux/blitz-1":["nano-gpt",262144,null,262144],
 "nano-gpt/nodecode/cyber-v1":["nano-gpt",1048576,131072,1048576],
 "nano-gpt/nothingiisreal/L3.1-70B-Celeste-V0.1-BF16":["nano-gpt",32768,16384,32768],
 "nano-gpt/nvidia/Llama-3.1-Nemotron-70B-Instruct-HF":["nano-gpt",16384,8192,16384],
