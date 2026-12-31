@@ -134,9 +134,11 @@ fireworks_ai/accounts/fireworks/models/glm-5p3-flash,context,1048576,1048573,fir
 fireworks_ai/accounts/fireworks/models/glm-5p3-flash,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/glm-5p3-flash
 fireworks_ai/accounts/fireworks/models/glm-5p4,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/glm-5p4
 fireworks_ai/accounts/fireworks/models/hy4p1-flash,context,524288,524283,fireworks-ai/accounts/fireworks/models/hy4p1-flash
+fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/kimi-k3p2-flash
 fireworks_ai/accounts/fireworks/models/minimax-m3p1-flash,max_output,1048576,524288,fireworks-ai/accounts/fireworks/models/minimax-m3p1-flash
 fireworks_ai/accounts/fireworks/models/minimax-m4,max_output,1048576,262144,fireworks-ai/accounts/fireworks/models/minimax-m4
 fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4,max_output,32768,128000,fireworks-ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4
+fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/nemotron-3p5-super-vl
 fireworks_ai/accounts/fireworks/models/qwen4-max,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/qwen4-max
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash
 fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us,max_output,1048576,131072,fireworks-ai/accounts/fireworks/models/ultramarine-1-flash-us
