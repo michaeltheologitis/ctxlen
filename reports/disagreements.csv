@@ -172,6 +172,9 @@ fireworks_ai/accounts/fireworks/routers/glm-flash-latest,context,1048576,1048573
 fireworks_ai/accounts/fireworks/routers/glm-flash-latest,max_output,1048576,131072,fireworks-ai/accounts/fireworks/routers/glm-flash-latest
 fireworks_ai/accounts/fireworks/routers/glm-latest,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/glm-latest
 fireworks_ai/accounts/fireworks/routers/glm-latest,max_output,128000,262144,fireworks-ai/accounts/fireworks/routers/glm-latest
+fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/kimi-k3p2-flash-flex
+fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/kimi-k3p2-flash-spot
+fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/kimi-k3p2-flash-us
 fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot,max_output,1048576,524288,fireworks-ai/accounts/fireworks/routers/minimax-m3p1-flash-spot
 fireworks_ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot,max_output,32768,128000,fireworks-ai/accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot
 fireworks_ai/accounts/fireworks/routers/qwen4-max-spot,context,1048576,1048573,fireworks-ai/accounts/fireworks/routers/qwen4-max-spot
