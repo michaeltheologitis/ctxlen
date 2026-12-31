@@ -7956,7 +7956,10 @@
 "fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us":["fireworks_ai",1048576,null,null],
 "fal_ai/alibaba/qwen-image-3.5/text-to-image":["fal_ai",null,null,null],
 "fal_ai/alibaba/qwen-image-3.5/edit":["fal_ai",null,null,null],
-"fal_ai/speridlabs/mundus-pro":["fal_ai",null,null,null]},
+"fal_ai/speridlabs/mundus-pro":["fal_ai",null,null,null],
+"fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-flex":["fireworks_ai",1048576,131072,null],
+"fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-flex":["fireworks_ai",1048576,null,null],
+"fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-spot":["fireworks_ai",1048576,null,null]},
 "fills":{
 "aihubmix/claude-fable-5-1":["aihubmix",1000000,128000,1000000],
 "aihubmix/claude-fable-5-2":["aihubmix",1000000,128000,1000000],
