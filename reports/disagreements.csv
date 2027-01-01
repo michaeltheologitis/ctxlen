@@ -112,7 +112,6 @@ deepinfra/deepseek-ai/DeepSeek-V4.1-Flash,max_output,131072,384000,deepinfra/dee
 deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1017,max_output,131072,384000,deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1017
 deepinfra/google/gemma-4-26B-A4B-it,max_output,262144,32768,deepinfra/google/gemma-4-26B-A4B-it
 deepinfra/google/gemma-4-31B-it,max_output,262144,32768,deepinfra/google/gemma-4-31B-it
-deepinfra/google/gemma-4-31B-it-Ultra,max_output,131072,8192,deepinfra/google/gemma-4-31B-it-Ultra
 deepinfra/google/gemma-4-31B-it-turbo,max_output,262144,16384,deepinfra/google/gemma-4-31B-it-turbo
 deepinfra/meta-llama/Llama-3.3-70B-Instruct-Turbo,max_output,131072,16384,deepinfra/meta-llama/Llama-3.3-70B-Instruct-Turbo
 deepinfra/meta-llama/Llama-4-Scout-17B-16E-Instruct,max_output,327680,16384,deepinfra/meta-llama/Llama-4-Scout-17B-16E-Instruct
@@ -127,6 +126,9 @@ deepinfra/zai-org/GLM-5.2,max_output,1048576,131072,deepinfra/zai-org/GLM-5.2
 deepinfra/zai-org/GLM-5.3-Flash,max_output,1048576,131072,deepinfra/zai-org/GLM-5.3-Flash
 deepseek.v3.2,max_input,156000,163840,amazon-bedrock/deepseek.v3.2
 deepseek.v3.2,max_output,8000,81920,amazon-bedrock/deepseek.v3.2
+empiriolabs/qwen3-7-flash,max_output,65536,131072,empiriolabs/qwen3-7-flash
+empiriolabs/qwen3-7-max,max_output,65536,131072,empiriolabs/qwen3-7-max
+empiriolabs/qwen3-7-plus,max_output,65536,131072,empiriolabs/qwen3-7-plus
 eu.anthropic.claude-sonnet-4-6,max_output,64000,128000,amazon-bedrock/eu.anthropic.claude-sonnet-4-6
 fireworks_ai/accounts/fireworks/models/glm-5p3,context,1048576,1048573,fireworks-ai/accounts/fireworks/models/glm-5p3
 fireworks_ai/accounts/fireworks/models/glm-5p3,max_output,128000,262144,fireworks-ai/accounts/fireworks/models/glm-5p3
