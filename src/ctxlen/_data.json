@@ -9040,8 +9040,6 @@
 "nano-gpt/openuncensored/deepseek-rsi:thinking":["nano-gpt",1048576,131072,1048576],
 "nano-gpt/openuncensored/deepseek-v4.1-flash-1214-uncensored":["nano-gpt",1048576,131072,1048576],
 "nano-gpt/openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking":["nano-gpt",1048576,131072,1048576],
-"nano-gpt/openuncensored/inkling-2-mini-uncensored":["nano-gpt",262144,65535,262144],
-"nano-gpt/openuncensored/inkling-2-small-uncensored":["nano-gpt",262144,131072,262144],
 "nano-gpt/openuncensored/muse-glimmer-1.5-30b-uncensored":["nano-gpt",262144,131072,262144],
 "nano-gpt/openuncensored/nemochonk-nano-95b-a7b-uncensored":["nano-gpt",262144,131072,262144],
 "nano-gpt/orca/orcacyber-ergo-1.0":["nano-gpt",1048064,131072,1048064],
